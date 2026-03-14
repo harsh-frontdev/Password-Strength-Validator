@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Validator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="validator-card">
+        <h1>Create Password</h1>
+        <div class="input-group">
+            <input type="password" id="password-input" placeholder="Enter password...">
+            <button id="toggle-btn">Show</button>
+        </div>
+
+        <ul class="criteria-list">
+            <li id="length" class="invalid">At least 8 characters</li>
+            <li id="uppercase" class="invalid">At least one uppercase letter</li>
+            <li id="number" class="invalid">At least one number</li>
+            <li id="special" class="invalid">At least one special character (@$!%*?)</li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
